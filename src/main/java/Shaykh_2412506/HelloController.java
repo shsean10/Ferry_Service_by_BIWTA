@@ -1,4 +1,4 @@
-package com.example.ferry_service_by_biwta;
+package Shaykh_2412506;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;

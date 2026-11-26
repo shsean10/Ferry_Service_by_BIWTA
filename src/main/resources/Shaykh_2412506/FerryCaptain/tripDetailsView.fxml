@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <Label layoutX="29.0" layoutY="21.0" prefHeight="29.0" prefWidth="223.0" text="Trip Details">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="backToHomeButton" layoutX="452.0" layoutY="23.0" mnemonicParsing="false" onAction="#handleBackToHomeButton" text="Back to home" />
+      <Button fx:id="showTripButton" layoutX="32.0" layoutY="117.0" mnemonicParsing="false" onAction="#handleShowTripButton" prefHeight="25.0" prefWidth="109.0" text="Show Trip" />
+      <TextField fx:id="tripIdTF" layoutX="29.0" layoutY="71.0" promptText="Trip ID" />
+      <Label fx:id="showTripLabel" layoutX="30.0" layoutY="176.0" prefHeight="46.0" prefWidth="500.0" style="-fx-background-color: #a6d5ef;" text="Trip Details" textFill="#0d0d0d" />
+   </children>
+</AnchorPane>
