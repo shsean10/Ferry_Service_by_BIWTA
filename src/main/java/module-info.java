@@ -3,6 +3,10 @@ module com.example.ferry_service_by_biwta {
     requires javafx.fxml;
 
 
-    opens com.example.ferry_service_by_biwta to javafx.fxml;
-    exports com.example.ferry_service_by_biwta;
+    opens Shaykh_2412506 to javafx.fxml;
+    exports Shaykh_2412506;
+    exports Shaykh_2412506.FerryCaptainController;
+    opens Shaykh_2412506.FerryCaptainController to javafx.fxml;
+    exports Shaykh_2412506.controller;
+    opens Shaykh_2412506.controller to javafx.fxml;
 }

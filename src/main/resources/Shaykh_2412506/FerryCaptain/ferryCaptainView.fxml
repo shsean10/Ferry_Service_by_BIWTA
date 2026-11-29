@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Shaykh_2412506.controller.ferryCaptainViewController">
+   <children>
+      <Label alignment="CENTER" layoutX="159.0" layoutY="14.0" prefHeight="33.0" prefWidth="247.0" text="Ferry Captain View">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="tripDetailsButton" layoutX="26.0" layoutY="87.0" mnemonicParsing="false" onAction="#handleTripDetailsButton" prefHeight="33.0" prefWidth="146.0" text="Trip Details" />
+      <Button fx:id="confirmDepartureButton" layoutX="26.0" layoutY="138.0" mnemonicParsing="false" onAction="#handleConfirmDepartureButton" prefHeight="33.0" prefWidth="146.0" text="Confirm Departure" />
+      <Button fx:id="safetyChecklistButton" layoutX="26.0" layoutY="188.0" mnemonicParsing="false" onAction="#handleSafetyChecklistButton" prefHeight="33.0" prefWidth="146.0" text="Safety Checklist" />
+      <Button fx:id="manifestVerificationButton" layoutX="26.0" layoutY="236.0" mnemonicParsing="false" onAction="#handleManifestVerificationButton" prefHeight="33.0" prefWidth="146.0" text="Manifest Verification" />
+      <Button fx:id="reportIncidentButton" layoutX="362.0" layoutY="87.0" mnemonicParsing="false" onAction="#handleReportIncidentButton" prefHeight="33.0" prefWidth="146.0" text="Report Incident" />
+      <Button fx:id="requestDepartureClearanceButton" layoutX="362.0" layoutY="138.0" mnemonicParsing="false" onAction="#handleRequestDepartureClearanceButton" prefHeight="33.0" prefWidth="171.0" text="Request Departure Clearance" />
+      <Button fx:id="updateTransitStatusButton" layoutX="362.0" layoutY="188.0" mnemonicParsing="false" onAction="#handleUpdateTransitStatusButton" prefHeight="33.0" prefWidth="146.0" text="Update Transit Status" />
+      <Button fx:id="fileDefectReportButton" layoutX="362.0" layoutY="236.0" mnemonicParsing="false" onAction="#handleFileDefectReportButton" prefHeight="33.0" prefWidth="146.0" text="File Defect Report" />
+   </children>
+</AnchorPane>

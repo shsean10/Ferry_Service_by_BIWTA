@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Shaykh_2412506.controller.terminalManagerController">
+   <children>
+      <Button fx:id="scheduleBoardButton" layoutX="21.0" layoutY="81.0" mnemonicParsing="false" onAction="#handlescheduleBoardButton" text="Schedule Board" />
+      <Label alignment="CENTER" layoutX="63.0" layoutY="14.0" prefHeight="41.0" prefWidth="426.0" text="Terminal Manager View" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="fleetStatusButton" layoutX="21.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleFleetStatusButton" text="Fleet Status" />
+      <Button fx:id="departureClearanceButton" layoutX="21.0" layoutY="175.0" mnemonicParsing="false" onAction="#handleDepartureClearanceButton" text="Departure Clearance" />
+      <Button fx:id="berthAllocationButton" layoutX="21.0" layoutY="224.0" mnemonicParsing="false" onAction="#handleBerthAllocationButton" text="Berth Allocation" />
+      <Button fx:id="vehicleQueueButton" layoutX="332.0" layoutY="81.0" mnemonicParsing="false" onAction="#handleVehicleQueueButton" text="Vehicle Queue" />
+      <Button fx:id="delayedFerryIncidentButton" layoutX="332.0" layoutY="130.0" mnemonicParsing="false" onAction="#handleDelayedFerryIncidentButton" text="Delayed Ferry Incident" />
+      <Button fx:id="priorityPassageButton" layoutX="332.0" layoutY="175.0" mnemonicParsing="false" onAction="#handlePriorityPassageButton" text="Priority Passage" />
+      <Button fx:id="broadcastAnnouncementButton" layoutX="332.0" layoutY="224.0" mnemonicParsing="false" onAction="#handleBroadcastAnnouncementButton" text="Broadcast Announcement" />
+   </children>
+</AnchorPane>
