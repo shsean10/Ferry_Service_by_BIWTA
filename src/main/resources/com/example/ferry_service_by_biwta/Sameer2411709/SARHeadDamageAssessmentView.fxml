@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="510.0" prefWidth="710.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.ferry_service_by_biwta.Sameer2411709.SARHeadDamageAssessmentViewController">
+
+    <Label layoutX="30.0" layoutY="22.0" text="Goal 7: Vessel Damage Assessment" />
+    <Button layoutX="550.0" layoutY="18.0" onAction="#backToDashboardButtonOnAction" text="Back to Dashboard" />
+
+    <Label layoutX="30.0" layoutY="65.0" text="Assessment ID:" />
+    <TextField fx:id="assessmentIdTextField" layoutX="140.0" layoutY="61.0" prefWidth="180.0" />
+
+    <Label layoutX="360.0" layoutY="65.0" text="Ferry ID:" />
+    <TextField fx:id="ferryIdTextField" layoutX="470.0" layoutY="61.0" prefWidth="180.0" />
+
+    <Label layoutX="30.0" layoutY="105.0" text="Severity:" />
+    <ComboBox fx:id="severityComboBox" layoutX="140.0" layoutY="101.0" prefWidth="180.0" />
+
+    <Label layoutX="360.0" layoutY="105.0" text="Est. Loss (BDT):" />
+    <TextField fx:id="estimatedLossTextField" layoutX="470.0" layoutY="101.0" prefWidth="180.0" />
+
+    <Label layoutX="30.0" layoutY="145.0" text="Date:" />
+    <DatePicker fx:id="assessmentDatePicker" layoutX="140.0" layoutY="141.0" prefWidth="180.0" />
+
+    <Label layoutX="360.0" layoutY="145.0" text="Remarks:" />
+    <TextField fx:id="remarksTextField" layoutX="470.0" layoutY="141.0" prefWidth="180.0" />
+
+    <Button layoutX="30.0" layoutY="182.0" prefWidth="160.0"
+            onAction="#saveAssessmentButtonOnAction" text="Save Assessment" />
+
+    <TableView fx:id="damageTableView" layoutX="30.0" layoutY="225.0" prefHeight="255.0" prefWidth="650.0">
+        <columns>
+            <TableColumn fx:id="assessmentIdCol" prefWidth="105.0" text="Assessment ID" />
+            <TableColumn fx:id="ferryIdCol" prefWidth="95.0" text="Ferry ID" />
+            <TableColumn fx:id="severityCol" prefWidth="105.0" text="Severity" />
+            <TableColumn fx:id="lossCol" prefWidth="110.0" text="Est. Loss" />
+            <TableColumn fx:id="dateCol" prefWidth="100.0" text="Date" />
+            <TableColumn fx:id="remarksCol" prefWidth="135.0" text="Remarks" />
+        </columns>
+    </TableView>
+
+</AnchorPane>
