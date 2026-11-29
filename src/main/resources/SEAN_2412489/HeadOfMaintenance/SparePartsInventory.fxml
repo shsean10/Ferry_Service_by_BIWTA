@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="900.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.HeadOfMaintenance.SparePartsInventoryController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <HBox alignment="CENTER_LEFT" spacing="12.0">
+         <children>
+            <Label text="Spare Parts Inventory">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Button fx:id="addNewPartButton" mnemonicParsing="false" onAction="#handlePrepareNewPart" text="Add New Part" />
+            <Button fx:id="updateStockButton" mnemonicParsing="false" onAction="#handlePrepareUpdateStock" text="Update Stock" />
+            <Button fx:id="removePartButton" mnemonicParsing="false" onAction="#handleRemovePart" style="-fx-background-color: #c0392b; -fx-text-fill: white;" text="Remove Part" />
+         </children>
+      </HBox>
+      <TableView fx:id="sparePartsTable" prefHeight="280.0" prefWidth="860.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="partCodeCol" prefWidth="110.0" text="Part Code" />
+            <TableColumn fx:id="partNameCol" prefWidth="170.0" text="Name" />
+            <TableColumn fx:id="compatibleTargetCol" prefWidth="190.0" text="Compatible Ferry / Component" />
+            <TableColumn fx:id="qtyInStockCol" prefWidth="130.0" text="Quantity in Stock" />
+            <TableColumn fx:id="minLevelCol" prefWidth="125.0" text="Minimum Level" />
+            <TableColumn fx:id="unitPriceCol" prefWidth="130.0" text="Unit Price (BDT)" />
+         </columns>
+      </TableView>
+      <GridPane hgap="12.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #dee2e6;" vgap="10.0">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+         <columnConstraints>
+            <ColumnConstraints prefWidth="140.0" />
+            <ColumnConstraints prefWidth="250.0" />
+            <ColumnConstraints prefWidth="150.0" />
+            <ColumnConstraints prefWidth="250.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+         <children>
+            <Label text="Part Code:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="partCodeField" promptText="e.g., SP-101" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Part Name:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <TextField fx:id="partNameField" promptText="Enter part name" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+            <Label text="Quantity:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="quantityField" promptText="Whole number" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Minimum Stock Level:" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <TextField fx:id="minimumLevelField" promptText="Whole number" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+            <Label text="Unit Price (BDT):" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="unitPriceField" promptText="Positive number" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="Supplier:" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <TextField fx:id="supplierField" promptText="Supplier name" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+
+            <Label text="Compatible Target:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <TextField fx:id="compatibleTargetField" promptText="Ferry Class / Component" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Button fx:id="savePartButton" mnemonicParsing="false" onAction="#handleSavePart" style="-fx-background-color: #1b365d; -fx-text-fill: white;" text="Save" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+            <Label fx:id="inventoryStatusLabel" textFill="#c0392b" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+   </children>
+</VBox>

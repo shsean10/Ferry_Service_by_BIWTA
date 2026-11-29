@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="900.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.HeadOfMaintenance.MaintenanceHistoryController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="Maintenance History Search &amp; Filter">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <HBox alignment="CENTER_LEFT" spacing="10.0">
+         <children>
+            <TextField fx:id="searchKeywordField" prefWidth="180.0" promptText="Ferry ID or Component" />
+            <ComboBox fx:id="maintenanceTypeComboBox" prefWidth="150.0" promptText="Maintenance Type" />
+            <ComboBox fx:id="statusFilterComboBox" prefWidth="130.0" promptText="Status" />
+            <DatePicker fx:id="dateFromPicker" prefWidth="135.0" promptText="Date From" />
+            <DatePicker fx:id="dateToPicker" prefWidth="135.0" promptText="Date To" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" spacing="12.0">
+         <children>
+            <Button fx:id="applyFilterButton" mnemonicParsing="false" onAction="#handleApplyFilter" style="-fx-background-color: #1b365d; -fx-text-fill: white;" text="Apply Filter" />
+            <Button fx:id="clearFilterButton" mnemonicParsing="false" onAction="#handleClearFilter" text="Clear Filter" />
+            <Button fx:id="viewRecordDetailsButton" mnemonicParsing="false" onAction="#handleViewRecordDetails" text="View Details" />
+            <Label fx:id="filterErrorLabel" textFill="#c0392b" />
+         </children>
+      </HBox>
+      <TableView fx:id="maintenanceHistoryTable" prefHeight="270.0" prefWidth="860.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="histRecordIdCol" prefWidth="110.0" text="Record ID" />
+            <TableColumn fx:id="histFerryIdCol" prefWidth="110.0" text="Ferry ID" />
+            <TableColumn fx:id="histComponentCol" prefWidth="150.0" text="Component" />
+            <TableColumn fx:id="histTypeCol" prefWidth="130.0" text="Type" />
+            <TableColumn fx:id="histDateCol" prefWidth="120.0" text="Date" />
+            <TableColumn fx:id="histCostCol" prefWidth="115.0" text="Cost (BDT)" />
+            <TableColumn fx:id="histStatusCol" prefWidth="120.0" text="Status" />
+         </columns>
+      </TableView>
+      <HBox spacing="25.0">
+         <children>
+            <Label fx:id="recordsCountLabel" text="Records Found: 0">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="totalCostLabel" text="Total Maintenance Cost: 0.00 BDT">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <TextArea fx:id="fullRecordDetailsArea" editable="false" prefHeight="100.0" promptText="Select a record and click 'View Details' to view work description, spare parts used, repair time, cost, and remarks." wrapText="true" />
+   </children>
+</VBox>
