@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="900.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.VehicleDriver.DriverMyBookingsController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="My Bookings Ã¢â‚¬â€ Terminal Pass &amp; Cancellation">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <TableView fx:id="myBookingsTable" prefHeight="280.0" prefWidth="860.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="myBookingIdCol" prefWidth="115.0" text="Booking ID" />
+            <TableColumn fx:id="myRouteCol" prefWidth="175.0" text="Route" />
+            <TableColumn fx:id="myTravelDateCol" prefWidth="120.0" text="Travel Date" />
+            <TableColumn fx:id="myFerryCol" prefWidth="120.0" text="Ferry" />
+            <TableColumn fx:id="myLicensePlateCol" prefWidth="125.0" text="License Plate" />
+            <TableColumn fx:id="myTollPaidCol" prefWidth="100.0" text="Toll Paid" />
+            <TableColumn fx:id="myStatusCol" prefWidth="100.0" text="Status" />
+         </columns>
+      </TableView>
+      <HBox alignment="CENTER_LEFT" spacing="12.0">
+         <children>
+            <Button fx:id="getTerminalPassButton" mnemonicParsing="false" onAction="#handleGetTerminalPass" style="-fx-background-color: #145a32; -fx-text-fill: white;" text="Get Terminal Pass" />
+            <Button fx:id="downloadPassButton" mnemonicParsing="false" onAction="#handleDownloadPass" text="Download Pass" />
+            <Button fx:id="cancelBookingButton" mnemonicParsing="false" onAction="#handleCancelBooking" style="-fx-background-color: #c0392b; -fx-text-fill: white;" text="Cancel Booking" />
+            <Label fx:id="myBookingsStatusLabel" textFill="#c0392b" />
+         </children>
+      </HBox>
+      <VBox spacing="6.0">
+         <children>
+            <Label text="Digital Terminal Pass Preview">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+            <TextArea fx:id="terminalPassDisplayArea" editable="false" prefHeight="150.0" promptText="Pass ID, QR Code Token, Driver Name, License Plate, Vehicle Category, Ferry, and Departure Time will appear here." wrapText="true" />
+         </children>
+      </VBox>
+   </children>
+</VBox>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="460.0" prefWidth="520.0" spacing="14.0" style="-fx-background-color: #f4f6f9;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.LoginController">
+   <padding>
+      <Insets bottom="35.0" left="45.0" right="45.0" top="35.0" />
+   </padding>
+   <children>
+      <Label text="BIWTA Ferry Service Management" textFill="#1b365d">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label text="Sign in with your 4 or 7 digit User ID" textFill="#576574" />
+      <VBox maxWidth="360.0" spacing="10.0" style="-fx-background-color: white; -fx-border-color: #dee2e6; -fx-border-radius: 6; -fx-background-radius: 6;">
+         <padding>
+            <Insets bottom="22.0" left="22.0" right="22.0" top="22.0" />
+         </padding>
+         <children>
+            <Label text="User ID (4 or 7 digits):" />
+            <TextField fx:id="userIdField" promptText="e.g., 2412489 or 1001" />
+            <Label text="Password:" />
+            <PasswordField fx:id="passwordField" promptText="8-20 chars (A-Z, a-z, 0-9, special)" />
+            <Label fx:id="errorLabel" textFill="#c0392b" wrapText="true" />
+            <Button fx:id="loginButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleLogin" style="-fx-background-color: #1b365d; -fx-text-fill: white; -fx-font-weight: bold;" text="Login" />
+         </children>
+      </VBox>
+      <Label text="Demo IDs: 2412489 / Sean@1234 (Maintenance) | 1001 / Driver@123 (Driver)" textFill="#7f8c8d">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+   </children>
+</VBox>

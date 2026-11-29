@@ -9,4 +9,13 @@ module com.example.ferry_service_by_biwta {
     opens Shaykh_2412506.FerryCaptainController to javafx.fxml;
     exports Shaykh_2412506.controller;
     opens Shaykh_2412506.controller to javafx.fxml;
+
+    opens SEAN_2412489 to javafx.fxml, javafx.base, javafx.graphics;
+    exports SEAN_2412489;
+    opens SEAN_2412489.nonUser to javafx.fxml, javafx.base;
+    exports SEAN_2412489.nonUser;
+    opens SEAN_2412489.HeadOfMaintenance to javafx.fxml, javafx.base;
+    exports SEAN_2412489.HeadOfMaintenance;
+    opens SEAN_2412489.VehicleDriver to javafx.fxml, javafx.base;
+    exports SEAN_2412489.VehicleDriver;
 }

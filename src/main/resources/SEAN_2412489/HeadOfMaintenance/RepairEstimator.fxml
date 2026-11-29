@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="900.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.HeadOfMaintenance.RepairEstimatorController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="Repair Time &amp; Cost Estimator">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <GridPane hgap="12.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #dee2e6;" vgap="10.0">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+         <columnConstraints>
+            <ColumnConstraints prefWidth="165.0" />
+            <ColumnConstraints prefWidth="240.0" />
+            <ColumnConstraints prefWidth="165.0" />
+            <ColumnConstraints prefWidth="240.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+         <children>
+            <Label text="Ferry ID:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <ComboBox fx:id="estFerryIdComboBox" prefWidth="230.0" promptText="Select Ferry" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Component:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <ComboBox fx:id="estComponentComboBox" prefWidth="230.0" promptText="Select Component" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+            <Label text="Repair Type:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <ComboBox fx:id="repairTypeComboBox" prefWidth="230.0" promptText="Minor Repair / Major Overhaul / Replacement" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Number of Technicians:" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <TextField fx:id="technicianCountField" promptText="At least 1" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+            <Label text="Labour Rate / Hour (BDT):" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="labourRateField" promptText="Positive number" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="Select Spare Part &amp; Qty:" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <HBox spacing="6.0" GridPane.columnIndex="3" GridPane.rowIndex="2">
+               <children>
+                  <ComboBox fx:id="sparePartComboBox" prefWidth="130.0" promptText="Part" />
+                  <TextField fx:id="partQtyField" prefWidth="50.0" promptText="Qty" />
+                  <Button fx:id="addPartToEstButton" mnemonicParsing="false" onAction="#handleAddPartToEstimate" text="Add" />
+               </children>
+            </HBox>
+         </children>
+      </GridPane>
+      <TableView fx:id="selectedPartsTable" prefHeight="190.0" prefWidth="860.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="estPartCodeCol" prefWidth="150.0" text="Part Code" />
+            <TableColumn fx:id="estPartNameCol" prefWidth="260.0" text="Part Name" />
+            <TableColumn fx:id="estPartQtyCol" prefWidth="140.0" text="Required Qty" />
+            <TableColumn fx:id="estPartUnitPriceCol" prefWidth="150.0" text="Unit Price (BDT)" />
+            <TableColumn fx:id="estPartSubtotalCol" prefWidth="150.0" text="Subtotal (BDT)" />
+         </columns>
+      </TableView>
+      <HBox alignment="CENTER_LEFT" spacing="15.0">
+         <children>
+            <Button fx:id="calculateEstimateButton" mnemonicParsing="false" onAction="#handleCalculateEstimate" style="-fx-background-color: #1b365d; -fx-text-fill: white;" text="Calculate Estimate" />
+            <Button fx:id="saveEstimateButton" mnemonicParsing="false" onAction="#handleSaveEstimate" text="Save Estimate" />
+            <Label fx:id="estimatorErrorLabel" textFill="#c0392b" />
+         </children>
+      </HBox>
+      <HBox spacing="25.0" style="-fx-background-color: #eef2f7; -fx-border-color: #ced6e0;">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+         <children>
+            <Label fx:id="estRepairTimeLabel" text="Estimated Repair Time: -- hrs" />
+            <Label fx:id="estLabourCostLabel" text="Labour Cost: 0.00 BDT" />
+            <Label fx:id="estPartsCostLabel" text="Parts Cost: 0.00 BDT" />
+            <Label fx:id="estTotalCostLabel" text="Total Estimated Cost: 0.00 BDT">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </children>
+</VBox>
