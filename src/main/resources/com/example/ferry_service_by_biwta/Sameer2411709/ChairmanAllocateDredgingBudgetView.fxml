@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="510.0" prefWidth="710.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.ferry_service_by_biwta.Sameer2411709.ChairmanAllocateDredgingBudgetViewController">
+
+    <Label layoutX="30.0" layoutY="22.0" text="Goal 5: Allocate Dredging Budget" />
+    <Button layoutX="550.0" layoutY="18.0" onAction="#backToDashboardButtonOnAction" text="Back to Dashboard" />
+
+    <Label layoutX="30.0" layoutY="65.0" text="Budget ID:" />
+    <TextField fx:id="budgetIdTextField" layoutX="140.0" layoutY="61.0" prefWidth="180.0" />
+
+    <Label layoutX="360.0" layoutY="65.0" text="River Channel:" />
+    <ComboBox fx:id="riverChannelComboBox" layoutX="470.0" layoutY="61.0" prefWidth="190.0" />
+
+    <Label layoutX="30.0" layoutY="105.0" text="Amount (BDT):" />
+    <TextField fx:id="amountTextField" layoutX="140.0" layoutY="101.0" prefWidth="180.0" />
+
+    <Label layoutX="360.0" layoutY="105.0" text="Allocation Date:" />
+    <DatePicker fx:id="allocationDatePicker" layoutX="470.0" layoutY="101.0" prefWidth="190.0" />
+
+    <Label layoutX="30.0" layoutY="145.0" text="Status:" />
+    <ComboBox fx:id="statusComboBox" layoutX="140.0" layoutY="141.0" prefWidth="180.0" />
+
+    <Button layoutX="360.0" layoutY="141.0" prefWidth="160.0"
+            onAction="#allocateBudgetButtonOnAction" text="Allocate Budget" />
+
+    <TableView fx:id="budgetTableView" layoutX="30.0" layoutY="195.0" prefHeight="280.0" prefWidth="650.0">
+        <columns>
+            <TableColumn fx:id="budgetIdCol" prefWidth="100.0" text="Budget ID" />
+            <TableColumn fx:id="channelCol" prefWidth="180.0" text="River Channel" />
+            <TableColumn fx:id="amountCol" prefWidth="130.0" text="Amount (BDT)" />
+            <TableColumn fx:id="dateCol" prefWidth="120.0" text="Date" />
+            <TableColumn fx:id="statusCol" prefWidth="120.0" text="Status" />
+        </columns>
+    </TableView>
+
+</AnchorPane>
