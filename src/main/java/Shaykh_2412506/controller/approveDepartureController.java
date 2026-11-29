@@ -7,7 +7,7 @@ import javafx.event.ActionEvent;
 public class approveDepartureController
 {
     @javafx.fxml.FXML
-    private TableView <trip, String>departureClearanceTableView;
+    private TableView<trip> departureClearanceTableView;
     @javafx.fxml.FXML
     private Button backToHomeButton;
     @javafx.fxml.FXML

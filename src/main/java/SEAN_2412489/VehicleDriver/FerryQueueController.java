@@ -1,7 +1,7 @@
 package SEAN_2412489.VehicleDriver;
 
-import SEAN_2412489.nonUser.DataStore;
-import SEAN_2412489.nonUser.FerryTripSlot;
+import nonUser.DataStore;
+import nonUser.FerryTripSlot;
 import javafx.beans.property.SimpleIntegerProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;

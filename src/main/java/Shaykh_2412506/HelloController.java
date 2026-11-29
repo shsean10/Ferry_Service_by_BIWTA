@@ -14,7 +14,7 @@ public class HelloController {
     @FXML
     protected void openPassengerDashboard(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(
-                getClass().getResource("/com/example/ferry_service_by_biwta/passenger-dashboard.fxml")
+                getClass().getResource("/Noor_2222161/passenger-dashboard.fxml")
         );
 
         Scene scene = new Scene(loader.load(), 900, 600);
@@ -30,7 +30,7 @@ public class HelloController {
     @FXML
     protected void openOfficerDashboard(ActionEvent event) throws IOException {
         FXMLLoader loader = new FXMLLoader(
-                getClass().getResource("/com/example/ferry_service_by_biwta/officer-dashboard.fxml")
+                getClass().getResource("/Noor_2222161/officer-dashboard.fxml")
         );
 
         Scene scene = new Scene(loader.load(), 900, 600);

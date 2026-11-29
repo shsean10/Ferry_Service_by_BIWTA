@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Sameer_2411709.SARHeadDashboardController">
+
+    <Label layoutX="225.0" layoutY="30.0" text="SAR Head Operations Dashboard" />
+
+    <Button layoutX="73.0" layoutY="90.0" onAction="#sarHeadLogEmergencyIncidentViewOnAction" prefHeight="35.0" prefWidth="240.0" text="1. Log Emergency Incident" />
+
+    <Button layoutX="60.0" layoutY="145.0" onAction="#sarHeadDispatchRescueBoatViewOnAction" prefHeight="35.0" prefWidth="240.0" text="2. Dispatch Rescue Boat" />
+
+    <Button layoutX="60.0" layoutY="200.0" onAction="#sarHeadBroadcastWarningAlarmViewOnAction" prefHeight="35.0" prefWidth="240.0" text="3. Broadcast Warning Alarm" />
+
+    <Button layoutX="60.0" layoutY="255.0" onAction="#sarHeadUpdateCasualtyCountsViewOnAction" prefHeight="35.0" prefWidth="240.0" text="4. Update Casualty Counts" />
+
+    <Button layoutX="350.0" layoutY="90.0" onAction="#sarHeadAlertTerminalHospitalViewOnAction" prefHeight="35.0" prefWidth="240.0" text="5. Alert Terminal Hospital" />
+
+    <Button layoutX="350.0" layoutY="145.0" onAction="#sarHeadLogSupplyDropViewOnAction" prefHeight="35.0" prefWidth="240.0" text="6. Log Supply Drop" />
+
+    <Button layoutX="334.0" layoutY="200.0" onAction="#sarHeadDamageAssessmentViewOnAction" prefHeight="35.0" prefWidth="240.0" text="7. Damage Assessment" />
+
+    <Button layoutX="350.0" layoutY="255.0" onAction="#sarHeadCloseMissionViewOnAction" prefHeight="35.0" prefWidth="240.0" text="8. Close Mission" />
+
+    <Button layoutX="265.0" layoutY="340.0" onAction="#signOutButtonOnAction" prefHeight="35.0" prefWidth="120.0" text="Sign Out" />
+
+</AnchorPane>

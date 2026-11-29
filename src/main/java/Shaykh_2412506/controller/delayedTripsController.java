@@ -18,7 +18,7 @@ public class delayedTripsController
     @javafx.fxml.FXML
     private DatePicker departureDateDP;
     @javafx.fxml.FXML
-    private TableView<trip, String> delayedTripTableView;
+    private TableView<trip> delayedTripTableView;
 
     @javafx.fxml.FXML
     public void initialize() {

@@ -1,6 +1,6 @@
 package SEAN_2412489.HeadOfMaintenance;
 
-import SEAN_2412489.nonUser.*;
+import nonUser.*;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Sameer_2411709.BIWTAChairmanDashboardController">
+
+    <Label layoutX="235.0" layoutY="30.0" text="BIWTA Chairman Dashboard" />
+
+    <Button layoutX="60.0" layoutY="90.0" onAction="#chairmanRegisterNewFerryViewOnAction" prefHeight="35.0" prefWidth="240.0" text="1. Register New Ferry" />
+
+    <Button layoutX="60.0" layoutY="145.0" onAction="#chairmanUpdatePassengerLimitViewOnAction" prefHeight="35.0" prefWidth="240.0" text="2. Update Passenger Limit" />
+
+    <Button layoutX="54.0" layoutY="200.0" onAction="#chairmanUpdateTicketFareViewOnAction" prefHeight="35.0" prefWidth="240.0" text="3. Update Ticket Fare" />
+
+    <Button layoutX="60.0" layoutY="255.0" onAction="#chairmanApproveRiverRouteViewOnAction" prefHeight="35.0" prefWidth="240.0" text="4. Approve River Route" />
+
+    <Button layoutX="325.0" layoutY="90.0" onAction="#chairmanAllocateDredgingBudgetViewOnAction" prefHeight="35.0" prefWidth="240.0" text="5. Allocate Dredging Budget" />
+
+    <Button layoutX="333.0" layoutY="145.0" onAction="#chairmanDecommissionFerryViewOnAction" prefHeight="35.0" prefWidth="240.0" text="6. Decommission Ferry" />
+
+    <Button layoutX="325.0" layoutY="200.0" onAction="#chairmanPublishPolicyNoticeViewOnAction" prefHeight="35.0" prefWidth="240.0" text="7. Publish Policy Notice" />
+
+    <Button layoutX="325.0" layoutY="255.0" onAction="#chairmanRevenueSummaryViewOnAction" prefHeight="35.0" prefWidth="240.0" text="8. Revenue Summary" />
+
+    <Button layoutX="265.0" layoutY="340.0" onAction="#signOutButtonOnAction" prefHeight="35.0" prefWidth="120.0" text="Sign Out" />
+
+</AnchorPane>

@@ -1,7 +1,7 @@
 package SEAN_2412489.HeadOfMaintenance;
 
-import SEAN_2412489.nonUser.DataStore;
-import SEAN_2412489.nonUser.MaintenanceHistoryRecord;
+import nonUser.DataStore;
+import nonUser.MaintenanceHistoryRecord;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;

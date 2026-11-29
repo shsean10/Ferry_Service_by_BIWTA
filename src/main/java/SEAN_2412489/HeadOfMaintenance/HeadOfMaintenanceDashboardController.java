@@ -1,6 +1,6 @@
 package SEAN_2412489.HeadOfMaintenance;
 
-import SEAN_2412489.nonUser.DataStore;
+import nonUser.DataStore;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -96,7 +96,7 @@ public class HeadOfMaintenanceDashboardController {
         DataStore.clearSession();
         contentPane.getChildren().clear();
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/SEAN_2412489/Login.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/login/Login.fxml"));
             Parent root = loader.load();
             Stage stage = (Stage) signOutButton.getScene().getWindow();
             stage.setTitle("BIWTA Ferry Service - Login");

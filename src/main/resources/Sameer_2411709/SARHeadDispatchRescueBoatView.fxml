@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="510.0" prefWidth="710.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Sameer_2411709.SARHeadDispatchRescueBoatViewController">
+
+    <Label layoutX="30.0" layoutY="22.0" text="Goal 2: Dispatch Rescue Boat" />
+    <Button layoutX="550.0" layoutY="18.0" onAction="#backToDashboardButtonOnAction" text="Back to Dashboard" />
+
+    <Label layoutX="30.0" layoutY="65.0" text="Boat ID:" />
+    <TextField fx:id="boatIdTextField" layoutX="130.0" layoutY="61.0" prefWidth="180.0" />
+
+    <Label layoutX="350.0" layoutY="65.0" text="Boat Name:" />
+    <TextField fx:id="boatNameTextField" layoutX="460.0" layoutY="61.0" prefWidth="190.0" />
+
+    <Label layoutX="30.0" layoutY="105.0" text="Mission ID:" />
+    <TextField fx:id="missionIdTextField" layoutX="130.0" layoutY="101.0" prefWidth="180.0" />
+
+    <Label layoutX="350.0" layoutY="105.0" text="Crew Count:" />
+    <TextField fx:id="crewCountTextField" layoutX="460.0" layoutY="101.0" prefWidth="190.0" />
+
+    <Label layoutX="30.0" layoutY="145.0" text="Dispatch Date:" />
+    <DatePicker fx:id="dispatchDatePicker" layoutX="130.0" layoutY="141.0" prefWidth="180.0" />
+
+    <Label layoutX="350.0" layoutY="145.0" text="Status:" />
+    <ComboBox fx:id="statusComboBox" layoutX="460.0" layoutY="141.0" prefWidth="190.0" />
+
+    <Button layoutX="30.0" layoutY="182.0" prefWidth="160.0"
+            onAction="#dispatchBoatButtonOnAction" text="Dispatch Boat" />
+
+    <TableView fx:id="boatTableView" layoutX="30.0" layoutY="225.0" prefHeight="255.0" prefWidth="650.0">
+        <columns>
+            <TableColumn fx:id="boatIdCol" prefWidth="90.0" text="Boat ID" />
+            <TableColumn fx:id="boatNameCol" prefWidth="140.0" text="Boat Name" />
+            <TableColumn fx:id="missionIdCol" prefWidth="110.0" text="Mission ID" />
+            <TableColumn fx:id="crewCol" prefWidth="90.0" text="Crew" />
+            <TableColumn fx:id="dateCol" prefWidth="110.0" text="Dispatch Date" />
+            <TableColumn fx:id="statusCol" prefWidth="110.0" text="Status" />
+        </columns>
+    </TableView>
+
+</AnchorPane>

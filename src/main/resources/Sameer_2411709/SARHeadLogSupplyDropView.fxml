@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Sameer_2411709.SARHeadLogSupplyDropViewController">
+
+    <Label layoutX="30.0" layoutY="22.0" text="Goal 6: Log Emergency Supply Drop" />
+    <Button layoutX="540.0" layoutY="18.0" onAction="#backToDashboardButtonOnAction" text="Back to Dashboard" />
+
+    <Label layoutX="30.0" layoutY="65.0" text="Drop ID:" />
+    <TextField fx:id="dropIdTextField" layoutX="130.0" layoutY="61.0" prefWidth="180.0" />
+
+    <Label layoutX="350.0" layoutY="65.0" text="Mission ID:" />
+    <TextField fx:id="missionIdTextField" layoutX="460.0" layoutY="61.0" prefWidth="180.0" />
+
+    <Label layoutX="30.0" layoutY="105.0" text="Supply Type:" />
+    <ComboBox fx:id="supplyTypeComboBox" layoutX="130.0" layoutY="101.0" prefWidth="180.0" />
+
+    <Label layoutX="350.0" layoutY="105.0" text="Quantity:" />
+    <TextField fx:id="quantityTextField" layoutX="460.0" layoutY="101.0" prefWidth="180.0" />
+
+    <Label layoutX="30.0" layoutY="145.0" text="Drop Date:" />
+    <DatePicker fx:id="dropDatePicker" layoutX="130.0" layoutY="141.0" prefWidth="180.0" />
+
+    <Button layoutX="350.0" layoutY="141.0" prefWidth="160.0"
+            onAction="#logSupplyDropButtonOnAction" text="Log Supply Drop" />
+
+    <TableView fx:id="supplyTableView" layoutX="30.0" layoutY="190.0" prefHeight="275.0" prefWidth="640.0">
+        <columns>
+            <TableColumn fx:id="dropIdCol" prefWidth="105.0" text="Drop ID" />
+            <TableColumn fx:id="missionIdCol" prefWidth="115.0" text="Mission ID" />
+            <TableColumn fx:id="supplyTypeCol" prefWidth="190.0" text="Supply Type" />
+            <TableColumn fx:id="quantityCol" prefWidth="110.0" text="Quantity" />
+            <TableColumn fx:id="dateCol" prefWidth="120.0" text="Drop Date" />
+        </columns>
+    </TableView>
+
+</AnchorPane>

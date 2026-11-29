@@ -11,14 +11,14 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane prefHeight="720.0" prefWidth="1150.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.VehicleDriver.VehicleDriverDashboardController">
+<BorderPane prefHeight="720.0" prefWidth="1150.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.VehicleDriver.VehicleDriverDashboardController">
    <top>
       <HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-background-color: #145a32;" BorderPane.alignment="CENTER">
          <padding>
             <Insets bottom="12.0" left="20.0" right="20.0" top="12.0" />
          </padding>
          <children>
-            <Label text="BIWTA Ferry Operations Ã¢â‚¬â€ Vehicle Driver Portal" textFill="WHITE">
+            <Label text="BIWTA Ferry Operations             Vehicle Driver Portal" textFill="WHITE">
                <font>
                   <Font name="System Bold" size="18.0" />
                </font>
