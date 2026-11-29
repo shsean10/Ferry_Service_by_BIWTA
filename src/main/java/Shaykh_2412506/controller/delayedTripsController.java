@@ -1,4 +1,7 @@
 package Shaykh_2412506.controller;
+import Shaykh_2412506.User.trip;
+import javafx.scene.control.*;
+import javafx.event.ActionEvent;
 
 public class delayedTripsController
 {
@@ -9,13 +12,13 @@ public class delayedTripsController
     @javafx.fxml.FXML
     private Button backToHomeButton;
     @javafx.fxml.FXML
-    private TableColumn tripIdCol;
+    private TableColumn<trip, String> tripIdCol;
     @javafx.fxml.FXML
     private TextField departureTimeTF;
     @javafx.fxml.FXML
     private DatePicker departureDateDP;
     @javafx.fxml.FXML
-    private TableView delayedTripTableView;
+    private TableView<trip, String> delayedTripTableView;
 
     @javafx.fxml.FXML
     public void initialize() {

@@ -1,9 +1,16 @@
 package Shaykh_2412506.controller;
 
+
+
+import javafx.scene.control.*;
+import javafx.event.ActionEvent;
+
+import java.io.IOException;
+
 public class vehicleQueueController
 {
     @javafx.fxml.FXML
-    private ComboBox priorityRankCB;
+    private ComboBox<String> priorityRankCB;
     @javafx.fxml.FXML
     private Button applyButton;
     @javafx.fxml.FXML

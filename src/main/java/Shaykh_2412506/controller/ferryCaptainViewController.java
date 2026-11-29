@@ -1,4 +1,7 @@
 package Shaykh_2412506.controller;
+import javafx.scene.control.*;
+import javafx.event.ActionEvent;
+
 
 public class ferryCaptainViewController
 {
