@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="900.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.VehicleDriver.BookVehicleSlotController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="Pre-Book Vehicle Deck Slot">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <GridPane hgap="12.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #dee2e6;" vgap="10.0">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+         <columnConstraints>
+            <ColumnConstraints prefWidth="155.0" />
+            <ColumnConstraints prefWidth="240.0" />
+            <ColumnConstraints prefWidth="165.0" />
+            <ColumnConstraints prefWidth="240.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+         <children>
+            <Label text="Departure Ghat:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <ComboBox fx:id="departureGhatComboBox" prefWidth="230.0" promptText="Select Departure Ghat" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Destination Ghat:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <ComboBox fx:id="destinationGhatComboBox" prefWidth="230.0" promptText="Select Destination Ghat" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+            <Label text="Travel Date:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <DatePicker fx:id="travelDatePicker" prefWidth="230.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Vehicle Category:" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <ComboBox fx:id="vehicleCategoryComboBox" prefWidth="230.0" promptText="Car / Bus / Truck" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+            <Label text="License Plate Number:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="licensePlateField" promptText="e.g., DHAKA-METRO-GA-11-2233" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Button fx:id="searchTripsButton" mnemonicParsing="false" onAction="#handleSearchTrips" style="-fx-background-color: #145a32; -fx-text-fill: white;" text="Search Trips" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <Label fx:id="bookingErrorLabel" textFill="#c0392b" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+         </children>
+      </GridPane>
+      <TableView fx:id="availableTripsTable" prefHeight="250.0" prefWidth="860.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="tripIdCol" prefWidth="140.0" text="Trip ID" />
+            <TableColumn fx:id="tripFerryCol" prefWidth="180.0" text="Ferry Name / ID" />
+            <TableColumn fx:id="departureTimeCol" prefWidth="180.0" text="Departure Time" />
+            <TableColumn fx:id="remainingDeckSpaceCol" prefWidth="190.0" text="Remaining Deck Space" />
+            <TableColumn fx:id="tripFareCol" prefWidth="160.0" text="Estimated Fare (BDT)" />
+         </columns>
+      </TableView>
+      <HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-background-color: #eafaf1; -fx-border-color: #a9dfbf;">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+         <children>
+            <Button fx:id="proceedReservationButton" mnemonicParsing="false" onAction="#handleProceedToReservation" style="-fx-background-color: #145a32; -fx-text-fill: white;" text="Proceed to Reservation" />
+            <Label fx:id="bookingSummaryLabel" text="Booking Summary: Select a trip slot to view total fare and hold a reservation." />
+         </children>
+      </HBox>
+   </children>
+</VBox>

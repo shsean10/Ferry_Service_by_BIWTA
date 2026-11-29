@@ -11,8 +11,7 @@
       prefHeight="550"
       style="-fx-background-color: #F3F7FA;"
       xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.example.ferry_service_by_biwta.HelloController">
-
+      fx:controller="Shaykh_2412506.HelloController">
     <padding>
         <Insets top="40" right="40" bottom="40" left="40"/>
     </padding>

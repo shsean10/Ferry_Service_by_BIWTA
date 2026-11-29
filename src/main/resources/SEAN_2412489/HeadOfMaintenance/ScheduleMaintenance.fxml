@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="900.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SEAN_2412489.HeadOfMaintenance.ScheduleMaintenanceController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="Schedule Maintenance or Repair Job">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <GridPane hgap="12.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #dee2e6;" vgap="10.0">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+         </padding>
+         <columnConstraints>
+            <ColumnConstraints prefWidth="170.0" />
+            <ColumnConstraints prefWidth="240.0" />
+            <ColumnConstraints prefWidth="170.0" />
+            <ColumnConstraints prefWidth="240.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+         <children>
+            <Label text="Ferry ID:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <ComboBox fx:id="schedFerryIdComboBox" prefWidth="230.0" promptText="Select Ferry" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Job Type:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <ComboBox fx:id="jobTypeComboBox" prefWidth="230.0" promptText="Scheduled Maintenance / Repair" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+            <Label text="Start Date:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <DatePicker fx:id="startDatePicker" prefWidth="230.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Start Time (HH:mm):" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <TextField fx:id="startTimeField" promptText="e.g., 09:30" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+            <Label text="Expected Duration (hrs):" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="expectedDurationField" promptText="Positive hours" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="Assigned Technician/Team:" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <TextField fx:id="assignedTeamField" promptText="Team or Technician Name" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+
+            <Label text="Job Description:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <TextArea fx:id="jobDescriptionArea" prefHeight="60.0" promptText="Describe scheduled work..." wrapText="true" GridPane.columnIndex="1" GridPane.columnSpan="3" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+      <HBox alignment="CENTER_LEFT" spacing="15.0">
+         <children>
+            <Button fx:id="scheduleJobButton" mnemonicParsing="false" onAction="#handleScheduleJob" style="-fx-background-color: #1b365d; -fx-text-fill: white;" text="Schedule Job" />
+            <Label fx:id="scheduleStatusLabel" textFill="#c0392b" />
+         </children>
+      </HBox>
+      <Label text="Scheduled Jobs &amp; Upcoming Ferry Commitments">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <TableView fx:id="scheduledJobsTable" prefHeight="210.0" prefWidth="860.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="jobIdCol" prefWidth="110.0" text="Job ID" />
+            <TableColumn fx:id="jobFerryIdCol" prefWidth="110.0" text="Ferry ID" />
+            <TableColumn fx:id="jobTypeCol" prefWidth="160.0" text="Job Type" />
+            <TableColumn fx:id="jobStartCol" prefWidth="160.0" text="Start Date &amp; Time" />
+            <TableColumn fx:id="jobDurationCol" prefWidth="110.0" text="Duration (hrs)" />
+            <TableColumn fx:id="jobTeamCol" prefWidth="110.0" text="Assigned Team" />
+            <TableColumn fx:id="jobStatusCol" prefWidth="95.0" text="Status" />
+         </columns>
+      </TableView>
+   </children>
+</VBox>
