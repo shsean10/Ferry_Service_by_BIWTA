@@ -2,15 +2,43 @@
 
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
 <?import javafx.scene.layout.VBox?>
 
-<?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+<VBox alignment="CENTER"
+      spacing="20"
+      prefWidth="800"
+      prefHeight="550"
+      style="-fx-background-color: #F3F7FA;"
+      xmlns:fx="http://javafx.com/fxml"
       fx:controller="com.example.ferry_service_by_biwta.HelloController">
+
     <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+        <Insets top="40" right="40" bottom="40" left="40"/>
     </padding>
 
-    <Label fx:id="welcomeText"/>
-    <Button text="Hello!" onAction="#onHelloButtonClick"/>
+    <Label text="BIWTA"
+           style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #168AAD;"/>
+
+    <Label text="Ferry Service Management System"
+           style="-fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #12304A;"/>
+
+    <Label text="Welcome! Please select your role to continue."
+           style="-fx-font-size: 16px; -fx-text-fill: #526575;"/>
+
+    <VBox alignment="CENTER" spacing="15">
+        <Button text="Passenger / Commuter"
+                onAction="#openPassengerDashboard"
+                prefWidth="300" prefHeight="50"
+                style="-fx-background-color: #168AAD; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 8;"/>
+
+        <Button text="Marine Safety &amp; Traffic Officer"
+                onAction="#openOfficerDashboard"
+                prefWidth="300" prefHeight="50"
+                style="-fx-background-color: #12304A; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 8;"/>
+    </VBox>
+
+    <Label text="Bangladesh Inland Water Transport Authority"
+           style="-fx-font-size: 12px; -fx-text-fill: #8295A5;"/>
+
 </VBox>
