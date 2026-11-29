@@ -2,6 +2,9 @@ module com.example.ferry_service_by_biwta {
     requires javafx.controls;
     requires javafx.fxml;
 
+    opens com.example.ferry_service_by_biwta.Sameer2411709 to javafx.fxml, javafx.base;
+    exports com.example.ferry_service_by_biwta.Sameer2411709;
+    
 
     opens Shaykh_2412506 to javafx.fxml;
     exports Shaykh_2412506;
