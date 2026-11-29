@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <Label layoutX="23.0" layoutY="22.0" text="Confirm Departure">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="backToHomeButton" layoutX="464.0" layoutY="23.0" mnemonicParsing="false" onAction="#handleBackToHomeButton" text="Back to home" />
+      <Button fx:id="departButton" layoutX="34.0" layoutY="243.0" mnemonicParsing="false" onAction="#handleDepartButton" prefHeight="37.0" prefWidth="178.0" text="Depart" />
+      <TextField fx:id="tripIdTF" layoutX="23.0" layoutY="59.0" promptText="Trip ID" />
+      <TextField fx:id="ferryIdTF" layoutX="23.0" layoutY="103.0" promptText="Ferry ID" />
+      <TextField fx:id="passengerCountTF" layoutX="23.0" layoutY="143.0" promptText="Passenger Count" />
+      <TextField fx:id="vehicleCountTF" layoutX="23.0" layoutY="188.0" promptText="Vehicle count" />
+      <CheckBox fx:id="loadCB" layoutX="264.0" layoutY="179.0" mnemonicParsing="false" text="Load in Capacity" />
+      <CheckBox fx:id="crewCB" layoutX="264.0" layoutY="119.0" mnemonicParsing="false" text="Crew confirmed" />
+      <CheckBox fx:id="checklistCB" layoutX="264.0" layoutY="147.0" mnemonicParsing="false" text="Checklist completed" />
+      <TextField fx:id="departTimeTF" layoutX="225.0" layoutY="59.0" promptText="Departure Time" />
+   </children>
+</AnchorPane>

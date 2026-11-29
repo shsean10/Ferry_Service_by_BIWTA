@@ -1,14 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="456.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <Label layoutX="21.0" layoutY="14.0" text="Dalily schedule Board">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="backToHomeButton" layoutX="434.0" layoutY="15.0" mnemonicParsing="false" onAction="#handleBackToHomeButton" text="Back to home" />
+      <Button layoutX="21.0" layoutY="175.0" mnemonicParsing="false" text="Add Trip" />
+      <TextField fx:id="tripIdTF" layoutX="14.0" layoutY="53.0" prefHeight="27.0" prefWidth="183.0" promptText="trip ID" />
+      <TextField fx:id="ferryIdTF" layoutX="14.0" layoutY="95.0" prefHeight="27.0" prefWidth="183.0" promptText="ferry ID" />
+      <TextField fx:id="destinationTF" layoutX="14.0" layoutY="138.0" prefHeight="27.0" prefWidth="183.0" promptText="Destination" />
+      <TextField fx:id="berthTF" layoutX="250.0" layoutY="53.0" prefHeight="27.0" prefWidth="183.0" promptText="berth" />
+      <TextField fx:id="statusTF" layoutX="250.0" layoutY="95.0" prefHeight="27.0" prefWidth="183.0" promptText="Status" />
+      <TableView fx:id="tripTableView" layoutX="12.0" layoutY="213.0" prefHeight="200.0" prefWidth="567.0">
+        <columns>
+          <TableColumn fx:id="tripIdCol" prefWidth="75.33331298828125" text="trip ID" />
+          <TableColumn fx:id="ferryIdCol" prefWidth="89.33334350585938" text="Ferry id" />
+            <TableColumn fx:id="destinationCol" prefWidth="124.66668701171875" text="Destination" />
+            <TableColumn fx:id="berthCol" prefWidth="76.6666259765625" text="Berth" />
+            <TableColumn fx:id="statusCol" prefWidth="83.33331298828125" text="Status" />
+            <TableColumn fx:id="departureDateCol" prefWidth="115.33333333333337" text="Departure Date" />
+        </columns>
+      </TableView>
+      <DatePicker fx:id="departureDateDP" layoutX="254.0" layoutY="139.0" promptText="Departure Date" />
+   </children>
 </AnchorPane>
