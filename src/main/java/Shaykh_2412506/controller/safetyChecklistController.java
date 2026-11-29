@@ -1,5 +1,8 @@
 package Shaykh_2412506.controller;
 
+import javafx.event.ActionEvent;
+import javafx.scene.control.*;
+
 public class safetyChecklistController
 {
     @javafx.fxml.FXML

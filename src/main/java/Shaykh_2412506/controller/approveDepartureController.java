@@ -1,17 +1,21 @@
 package Shaykh_2412506.controller;
 
+import Shaykh_2412506.User.trip;
+import javafx.scene.control.*;
+import javafx.event.ActionEvent;
+
 public class approveDepartureController
 {
     @javafx.fxml.FXML
-    private TableView departureClearanceTableView;
+    private TableView <trip, String>departureClearanceTableView;
     @javafx.fxml.FXML
     private Button backToHomeButton;
     @javafx.fxml.FXML
     private TextArea manifestSummaryLabel;
     @javafx.fxml.FXML
-    private TableColumn ferryIdCol;
+    private TableColumn <trip, String>ferryIdCol;
     @javafx.fxml.FXML
-    private TableColumn tripIdCol;
+    private TableColumn <trip, String>tripIdCol;
     @javafx.fxml.FXML
     private Label safetyChecklistStatusLabel;
     @javafx.fxml.FXML
