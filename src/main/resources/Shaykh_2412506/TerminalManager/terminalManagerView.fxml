@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Shaykh_2412506.controller.terminalManagerController">
    <children>
       <Button fx:id="scheduleBoardButton" layoutX="21.0" layoutY="81.0" mnemonicParsing="false" onAction="#handlescheduleBoardButton" text="Schedule Board" />
       <Label alignment="CENTER" layoutX="63.0" layoutY="14.0" prefHeight="41.0" prefWidth="426.0" text="Terminal Manager View" textAlignment="CENTER">

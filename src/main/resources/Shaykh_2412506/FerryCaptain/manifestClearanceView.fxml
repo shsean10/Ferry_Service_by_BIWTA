@@ -6,8 +6,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Shaykh_2412506.controller.manifestClearanceController">
    <children>
       <Label layoutX="23.0" layoutY="25.0" prefHeight="27.0" prefWidth="188.0" text="Manifest Clearance">
          <font>
@@ -20,5 +19,6 @@
       <Button fx:id="backToHomeButton" layoutX="441.0" layoutY="26.0" mnemonicParsing="false" onAction="#handleBackToHomeButton" text="Back to home" />
       <TextField fx:id="vehicleCountTF" layoutX="23.0" layoutY="114.0" promptText="Vehicle Count" />
       <TextField fx:id="weightCountTF" layoutX="23.0" layoutY="157.0" promptText="Weight Count" />
+      <Label fx:id="summaryLabel" layoutX="23.0" layoutY="276.0" prefHeight="35.0" prefWidth="345.0" style="-fx-background-color: #5ac3e6;" text="Summary" textFill="#090909" />
    </children>
 </AnchorPane>
