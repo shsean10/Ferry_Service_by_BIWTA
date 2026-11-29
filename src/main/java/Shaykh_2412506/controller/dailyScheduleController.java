@@ -27,7 +27,7 @@ public class dailyScheduleController
     @javafx.fxml.FXML
     private TextField tripIdTF;
     @javafx.fxml.FXML
-    private TableView<trip,String> tripTableView;
+    private TableView<trip> tripTableView;
     @javafx.fxml.FXML
     private TextField statusTF;
     @javafx.fxml.FXML
